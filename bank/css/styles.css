@@ -1,0 +1,54 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    background-color: #0b2a3a; 
+    background-image: url("images/banko.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+
+.card {
+    width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    letter-spacing: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    text-align: left;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 10px;
+}
+
+td {
+    padding: 10px 0;
+}
+
+.credit {
+    color: #ffffff;
+}
+
+.overdrawn {
+    color: orange;
+}
